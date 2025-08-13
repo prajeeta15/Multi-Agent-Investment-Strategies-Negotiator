@@ -1,0 +1,26 @@
+# Core data & analysis
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+scikit-learn==1.5.1
+yfinance==0.2.43
+matplotlib==3.9.1
+
+# LangChain & LangGraph
+langchain==0.2.12
+langgraph==0.0.65
+pydantic==2.8.2
+tiktoken==0.7.0
+
+# LLM providers (OpenAI, can swap for others)
+openai==1.37.0
+
+# RAGAS evaluation
+ragas==0.1.9
+datasets==2.19.1
+sentence-transformers==3.0.1
+evaluate==0.4.1
+
+# Jupyter (optional, for notebooks/debugging)
+notebook==7.2.1
+ipykernel==6.29.4
